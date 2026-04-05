@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+</head>
+<body>
+<h2>Scholarship / Seminar Registration Form</h2>
+<form action="#" method="post">
+
+<!-- Personal Details -->
+<fieldset>
+<legend>Personal Details</legend>
+Name: <input type="text" name="name" required><br><br> Email: <input type="email" name="email" required><br><br>
+Age: <input type="number" name="age" min="10" max="100"><br><br>
+</fieldset>
+
+<!-- Gender -->
+<fieldset>
+<legend>Gender</legend>
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+</fieldset><br>
+ 
+ 
+
+<!-- Courses / Seminars Interested -->
+
+<fieldset>
+<legend>Interested Programs</legend>
+<input type="checkbox" name="program" value="Scholarship"> Scholarship<br>
+<input type="checkbox" name="program" value="Seminar"> Seminar<br>
+<input type="checkbox" name="program" value="Workshop"> Workshop<br>
+</fieldset><br>
+
+<!-- Education Level -->
+<fieldset>
+<legend>Education Level</legend>
+<select name="education" required>
+<option value="">--Select--</option>
+<option value="High School">High School</option>
+<option value="Undergraduate">Undergraduate</option>
+<option value="Graduate">Graduate</option>
+</select>
+</fieldset><br>
+
+<input type="submit" value="Register">
+</form>
+</body>
+</html>
+
+
+
+
